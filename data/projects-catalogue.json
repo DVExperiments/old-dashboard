@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:03:24.695485+00:00",
+  "generatedAt": "2026-12-04T21:00:07.009545+00:00",
   "projects": [
     {
       "slug": "little-worlds-nz",
@@ -188,7 +188,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-03T19:59:37Z",
+      "updatedAt": "2026-12-04T19:27:36Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for dialogue-lab",
       "overview": [
@@ -340,6 +340,29 @@
       "notice": "GitHub Pages is enabled."
     },
     {
+      "slug": "field-director",
+      "title": "Field Director",
+      "tagline": "Public project in the DV Experiments collection: Field-Director.",
+      "description": "Public project in the DV Experiments collection: Field-Director.",
+      "category": "Experiments",
+      "platform": "HTML",
+      "year": "2026",
+      "featured": false,
+      "embed": false,
+      "updatedAt": "2026-12-04T18:11:43Z",
+      "image": "assets/cover-default.svg",
+      "imageAlt": "Artwork for Field-Director",
+      "overview": [
+        "Public project in the DV Experiments collection: Field-Director."
+      ],
+      "highlights": [],
+      "tags": [],
+      "status": "live",
+      "liveUrl": "https://dvexperiments.github.io/Field-Director/",
+      "repoUrl": "https://github.com/DVExperiments/Field-Director",
+      "notice": "GitHub Pages is enabled."
+    },
+    {
       "slug": "floorplan",
       "title": "Floorplan",
       "tagline": "FloorPlan Studio 1.0 Edition",
@@ -487,7 +510,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-03T07:54:01Z",
+      "updatedAt": "2026-12-04T08:05:42Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Goodscroll",
       "overview": [
@@ -629,7 +652,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-04T04:24:21Z",
+      "updatedAt": "2026-12-04T14:56:04Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Market-Rain",
       "overview": [
@@ -788,7 +811,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-03T07:51:35Z",
+      "updatedAt": "2026-12-04T08:03:25Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for old-dashboard",
       "overview": [
@@ -903,7 +926,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-04T04:35:36Z",
+      "updatedAt": "2026-12-04T15:05:58Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for PlayLab-Pages",
       "overview": [
@@ -949,7 +972,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-03T09:27:58Z",
+      "updatedAt": "2026-12-04T16:26:32Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Profession-Workshop",
       "overview": [
@@ -1067,7 +1090,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-03T13:27:57Z",
+      "updatedAt": "2026-12-04T17:27:03Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for tech-brief",
       "overview": [
@@ -1204,7 +1227,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-03T14:05:50Z",
+      "updatedAt": "2026-12-04T17:42:07Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for WorldPulse",
       "overview": [
