@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:20:59.077830+00:00",
+  "generatedAt": "2026-12-10T23:09:16.149663+00:00",
   "projects": [
     {
       "slug": "little-worlds-nz",
@@ -188,7 +188,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-09T18:57:12Z",
+      "updatedAt": "2026-12-10T08:17:02Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for dialogue-lab",
       "overview": [
@@ -510,7 +510,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-09T11:45:31Z",
+      "updatedAt": "2026-12-10T03:23:09Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Goodscroll",
       "overview": [
@@ -652,7 +652,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-09T21:09:38Z",
+      "updatedAt": "2026-12-10T09:43:51Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Market-Rain",
       "overview": [
@@ -811,7 +811,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-09T11:43:00Z",
+      "updatedAt": "2026-12-10T03:21:00Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for old-dashboard",
       "overview": [
@@ -926,7 +926,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-09T22:45:33Z",
+      "updatedAt": "2026-12-10T14:37:57Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for PlayLab-Pages",
       "overview": [
@@ -972,7 +972,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-09T22:46:00Z",
+      "updatedAt": "2026-12-10T22:46:38Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Profession-Workshop",
       "overview": [
@@ -1090,7 +1090,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-09T12:47:15Z",
+      "updatedAt": "2026-12-10T19:42:46Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for tech-brief",
       "overview": [
@@ -1227,7 +1227,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-09T13:53:19Z",
+      "updatedAt": "2026-12-10T20:27:42Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for WorldPulse",
       "overview": [
@@ -1403,6 +1403,29 @@
       "status": "repository",
       "liveUrl": "",
       "repoUrl": "https://github.com/DVExperiments/test",
+      "notice": "Public repository; no Pages site detected."
+    },
+    {
+      "slug": "test2",
+      "title": "Test2",
+      "tagline": "Public project in the DV Experiments collection: test2.",
+      "description": "Public project in the DV Experiments collection: test2.",
+      "category": "Experiments",
+      "platform": "GitHub project",
+      "year": "2026",
+      "featured": false,
+      "embed": false,
+      "updatedAt": "2026-12-10T22:31:00Z",
+      "image": "assets/cover-default.svg",
+      "imageAlt": "Artwork for test2",
+      "overview": [
+        "Public project in the DV Experiments collection: test2."
+      ],
+      "highlights": [],
+      "tags": [],
+      "status": "repository",
+      "liveUrl": "",
+      "repoUrl": "https://github.com/DVExperiments/test2",
       "notice": "Public repository; no Pages site detected."
     }
   ]
