@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:32:47.605926+00:00",
+  "generatedAt": "2026-12-15T14:11:10.287926+00:00",
   "projects": [
     {
       "slug": "little-worlds-nz",
@@ -188,7 +188,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-14T05:40:22Z",
+      "updatedAt": "2026-12-14T23:30:53Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for dialogue-lab",
       "overview": [
@@ -510,7 +510,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-13T21:59:38Z",
+      "updatedAt": "2026-12-14T14:34:36Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Goodscroll",
       "overview": [
@@ -652,7 +652,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-14T14:17:02Z",
+      "updatedAt": "2026-12-15T12:02:32Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Market-Rain",
       "overview": [
@@ -811,7 +811,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-13T21:57:32Z",
+      "updatedAt": "2026-12-14T14:32:48Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for old-dashboard",
       "overview": [
@@ -926,7 +926,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-14T01:08:48Z",
+      "updatedAt": "2026-12-14T23:52:59Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for PlayLab-Pages",
       "overview": [
@@ -945,11 +945,11 @@
       "tagline": "Public project in the DV Experiments collection: PlayLab-Tool-Finder.",
       "description": "Public project in the DV Experiments collection: PlayLab-Tool-Finder.",
       "category": "Experiments",
-      "platform": "Python",
+      "platform": "JavaScript",
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-08T21:39:54Z",
+      "updatedAt": "2026-12-14T23:29:49Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for PlayLab-Tool-Finder",
       "overview": [
@@ -972,7 +972,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-13T23:10:06Z",
+      "updatedAt": "2026-12-15T04:04:53Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Profession-Workshop",
       "overview": [
@@ -1090,7 +1090,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-14T14:08:01Z",
+      "updatedAt": "2026-12-15T11:28:01Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for tech-brief",
       "overview": [
@@ -1227,7 +1227,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-14T14:24:24Z",
+      "updatedAt": "2026-12-15T11:49:04Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for WorldPulse",
       "overview": [
