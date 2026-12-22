@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:49:11.588341+00:00",
+  "generatedAt": "2026-12-22T00:49:33.576498+00:00",
   "projects": [
     {
       "slug": "little-worlds-nz",
@@ -188,7 +188,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-21T07:55:25Z",
+      "updatedAt": "2026-12-22T00:33:37Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for dialogue-lab",
       "overview": [
@@ -455,6 +455,29 @@
       "notice": "GitHub Pages is enabled."
     },
     {
+      "slug": "futures-cone",
+      "title": "Futures Cone",
+      "tagline": "Public project in the DV Experiments collection: Futures-Cone.",
+      "description": "Public project in the DV Experiments collection: Futures-Cone.",
+      "category": "Experiments",
+      "platform": "JavaScript",
+      "year": "2026",
+      "featured": false,
+      "embed": false,
+      "updatedAt": "2026-12-21T20:20:15Z",
+      "image": "assets/cover-default.svg",
+      "imageAlt": "Artwork for Futures-Cone",
+      "overview": [
+        "Public project in the DV Experiments collection: Futures-Cone."
+      ],
+      "highlights": [],
+      "tags": [],
+      "status": "live",
+      "liveUrl": "https://dvexperiments.github.io/Futures-Cone/",
+      "repoUrl": "https://github.com/DVExperiments/Futures-Cone",
+      "notice": "GitHub Pages is enabled."
+    },
+    {
       "slug": "glacial",
       "title": "Glacial",
       "tagline": "The Worlds Slowest Race - Every race is generated deterministically from its date, so every visitor sees ",
@@ -510,7 +533,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-21T05:56:26Z",
+      "updatedAt": "2026-12-21T15:50:33Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Goodscroll",
       "overview": [
@@ -521,6 +544,29 @@
       "status": "live",
       "liveUrl": "https://dvexperiments.github.io/Goodscroll/",
       "repoUrl": "https://github.com/DVExperiments/Goodscroll",
+      "notice": "GitHub Pages is enabled."
+    },
+    {
+      "slug": "inside-the-model",
+      "title": "Inside The Model",
+      "tagline": "Public project in the DV Experiments collection: Inside-the-Model.",
+      "description": "Public project in the DV Experiments collection: Inside-the-Model.",
+      "category": "Experiments",
+      "platform": "JavaScript",
+      "year": "2026",
+      "featured": false,
+      "embed": false,
+      "updatedAt": "2026-12-21T22:13:40Z",
+      "image": "assets/cover-default.svg",
+      "imageAlt": "Artwork for Inside-the-Model",
+      "overview": [
+        "Public project in the DV Experiments collection: Inside-the-Model."
+      ],
+      "highlights": [],
+      "tags": [],
+      "status": "live",
+      "liveUrl": "https://dvexperiments.github.io/Inside-the-Model/",
+      "repoUrl": "https://github.com/DVExperiments/Inside-the-Model",
       "notice": "GitHub Pages is enabled."
     },
     {
@@ -652,7 +698,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-21T10:42:52Z",
+      "updatedAt": "2026-12-21T21:06:32Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Market-Rain",
       "overview": [
@@ -811,7 +857,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-21T05:55:23Z",
+      "updatedAt": "2026-12-21T15:49:12Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for old-dashboard",
       "overview": [
@@ -926,7 +972,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-21T10:55:25Z",
+      "updatedAt": "2026-12-21T22:22:04Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for PlayLab-Pages",
       "overview": [
@@ -972,7 +1018,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-21T15:24:43Z",
+      "updatedAt": "2026-12-21T17:14:42Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Profession-Workshop",
       "overview": [
@@ -1088,7 +1134,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-21T02:06:45Z",
+      "updatedAt": "2026-12-21T18:58:29Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for tech-brief",
       "overview": [
@@ -1225,7 +1271,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-21T09:09:54Z",
+      "updatedAt": "2026-12-21T19:14:10Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for WorldPulse",
       "overview": [
