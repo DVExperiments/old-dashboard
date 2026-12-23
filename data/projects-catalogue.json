@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:17:17.842851+00:00",
+  "generatedAt": "2026-12-23T14:04:10.572571+00:00",
   "projects": [
     {
       "slug": "little-worlds-nz",
@@ -188,7 +188,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-23T01:23:54Z",
+      "updatedAt": "2026-12-23T07:51:59Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for dialogue-lab",
       "overview": [
@@ -345,11 +345,11 @@
       "tagline": "Public project in the DV Experiments collection: Field-Director.",
       "description": "Public project in the DV Experiments collection: Field-Director.",
       "category": "Experiments",
-      "platform": "HTML",
+      "platform": "JavaScript",
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-12T08:34:04Z",
+      "updatedAt": "2026-12-23T08:16:32Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Field-Director",
       "overview": [
@@ -360,6 +360,29 @@
       "status": "live",
       "liveUrl": "https://dvexperiments.github.io/Field-Director/",
       "repoUrl": "https://github.com/DVExperiments/Field-Director",
+      "notice": "GitHub Pages is enabled."
+    },
+    {
+      "slug": "field-director-prototype",
+      "title": "Field Director Prototype",
+      "tagline": "Public project in the DV Experiments collection: Field-Director-Prototype.",
+      "description": "Public project in the DV Experiments collection: Field-Director-Prototype.",
+      "category": "Experiments",
+      "platform": "HTML",
+      "year": "2026",
+      "featured": false,
+      "embed": false,
+      "updatedAt": "2026-12-12T08:34:04Z",
+      "image": "assets/cover-default.svg",
+      "imageAlt": "Artwork for Field-Director-Prototype",
+      "overview": [
+        "Public project in the DV Experiments collection: Field-Director-Prototype."
+      ],
+      "highlights": [],
+      "tags": [],
+      "status": "live",
+      "liveUrl": "https://dvexperiments.github.io/Field-Director-Prototype/",
+      "repoUrl": "https://github.com/DVExperiments/Field-Director-Prototype",
       "notice": "GitHub Pages is enabled."
     },
     {
@@ -533,7 +556,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-22T23:21:03Z",
+      "updatedAt": "2026-12-23T06:18:40Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Goodscroll",
       "overview": [
@@ -698,7 +721,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-23T01:26:31Z",
+      "updatedAt": "2026-12-23T10:12:37Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Market-Rain",
       "overview": [
@@ -857,7 +880,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-22T23:20:06Z",
+      "updatedAt": "2026-12-23T06:17:22Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for old-dashboard",
       "overview": [
@@ -972,7 +995,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-23T01:29:15Z",
+      "updatedAt": "2026-12-23T10:29:27Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for PlayLab-Pages",
       "overview": [
@@ -1018,7 +1041,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-22T15:19:21Z",
+      "updatedAt": "2026-12-23T13:50:32Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for Profession-Workshop",
       "overview": [
@@ -1134,7 +1157,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-23T01:46:27Z",
+      "updatedAt": "2026-12-23T07:54:49Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for tech-brief",
       "overview": [
@@ -1271,7 +1294,7 @@
       "year": "2026",
       "featured": false,
       "embed": false,
-      "updatedAt": "2026-12-23T01:59:02Z",
+      "updatedAt": "2026-12-23T09:06:50Z",
       "image": "assets/cover-default.svg",
       "imageAlt": "Artwork for WorldPulse",
       "overview": [
